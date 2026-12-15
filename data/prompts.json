@@ -1,0 +1,4267 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-15T14:15:34.856Z",
+  "letters": [
+    "B",
+    "S",
+    "T",
+    "P",
+    "D",
+    "F",
+    "M",
+    "R",
+    "A"
+  ],
+  "pool": [
+    "letter-b",
+    "blox-fruits",
+    "horror",
+    "letter-s",
+    "luau",
+    "game-any",
+    "letter-t",
+    "classic",
+    "letter-p",
+    "adopt-me-pets",
+    "anime",
+    "letter-d",
+    "avatar-items",
+    "letter-f",
+    "driving",
+    "letter-m",
+    "genres",
+    "letter-r",
+    "studio-services",
+    "letter-a",
+    "simulator"
+  ],
+  "prompts": {
+    "game-any": {
+      "id": "game-any",
+      "bucket": "wildcard",
+      "category": "ANY GAME",
+      "text": "Name a Roblox game.",
+      "answers": [
+        {
+          "name": "Adopt Me!",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Brookhaven RP",
+          "aliases": [
+            "Brookhaven"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Blox Fruits",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Grow a Garden",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Rivals",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "DOORS",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Murder Mystery 2",
+          "aliases": [
+            "MM2"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "BedWars",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Dress to Impress",
+          "aliases": [
+            "DTI"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Pet Simulator 99",
+          "aliases": [
+            "Pet Sim 99",
+            "PS99"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "The Strongest Battlegrounds",
+          "aliases": [
+            "Strongest Battlegrounds",
+            "TSB"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Tower of Hell",
+          "aliases": [
+            "ToH"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Steal a Brainrot",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Welcome to Bloxburg",
+          "aliases": [
+            "Bloxburg"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Arsenal",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Piggy",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Blade Ball",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Bee Swarm Simulator",
+          "aliases": [
+            "Bee Swarm"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Da Hood",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Jailbreak",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Work at a Pizza Place",
+          "aliases": [
+            "Pizza Place"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Natural Disaster Survival",
+          "aliases": [
+            "NDS"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Flood Escape 2",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Royale High",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "MeepCity",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Theme Park Tycoon 2",
+          "aliases": [
+            "Theme Park Tycoon"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Sol's RNG",
+          "aliases": [
+            "Sols RNG"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Slap Battles",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Dead Rails",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "99 Nights in the Forest",
+          "aliases": [
+            "99 Nights"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Dandy's World",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Blue Lock Rivals",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Jujutsu Shenanigans",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Fisch",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Apeirophobia",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Anime Vanguards",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Anime Last Stand",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Arcane Odyssey",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Build a Boat for Treasure",
+          "aliases": [
+            "Build a Boat"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Break In",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Bad Business",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Big Paintball",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Berry Avenue RP",
+          "aliases": [
+            "Berry Avenue"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Deepwoken",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Driving Empire",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Anime Fighters Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Forsaken",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Flee the Facility",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Guts & Blackpowder",
+          "aliases": [
+            "G&B"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Grace",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Heroes Battlegrounds",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Haikyuu Legends",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Jujutsu Infinite",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "King Legacy",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Project Slayers",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Grand Piece Online",
+          "aliases": [
+            "GPO"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Fruit Battlegrounds",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "A One Piece Game",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Dragon Blox",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Demonfall",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Shindo Life",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Pls Donate",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Plants vs Brainrots",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Pressure",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Pets Go",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Phantom Forces",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Prison Life",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Pet Simulator X",
+          "aliases": [
+            "Pet Sim X",
+            "PSX"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Power Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Arm Wrestle Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Rate My Avatar",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Restaurant Tycoon 2",
+          "aliases": [
+            "Restaurant Tycoon"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Retail Tycoon 2",
+          "aliases": [
+            "Retail Tycoon"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Sonic Speed Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "SharkBite",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Survive the Killer",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "The Mimic",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Toilet Tower Defense",
+          "aliases": [
+            "TTD"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Tower Defense Simulator",
+          "aliases": [
+            "TDS"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Miner's Haven",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Mining Simulator 2",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Midnight Racing: Tokyo",
+          "aliases": [
+            "Midnight Racing"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Club Roblox",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Mad City",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Emergency Response: Liberty County",
+          "aliases": [
+            "ERLC"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Car Crushers 2",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Counter Blox",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Combat Warriors",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Criminality",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Combat Initiation",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Rise of Nations",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Lumber Tycoon 2",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Sakura Stand",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Regretevator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Booga Booga",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Break In 2",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Base Battles",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Breaking Point",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Before the Dawn",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Blackhawk Rescue Mission 5",
+          "aliases": [
+            "BRM5"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Dragon Ball Online Generations",
+          "aliases": [
+            "DBOG"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Dungeon Quest",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Dinosaur Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Doomspire Brickbattle",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Epic Minigames",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Emergency Hamburg",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Fashion Famous",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Fling Things and People",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Football Fusion 2",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Firework Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Flood Escape",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Greenville",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Item Asylum",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Islands",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Muscle Legends",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Mining Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Murderers vs Sheriffs Duels",
+          "aliases": [
+            "MvsD"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Mega Easy Obby",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Pet Catchers",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Pilgrammed",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Prison Escape",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Project Pokemon",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Pixel Piece",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Peroxide",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Phighting!",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Paintball",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Speed Run 4",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Survive the Disasters",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Swordburst 2",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "SpongeBob Tower Defense",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Specter",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Super Bomb Survival",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Treasure Quest",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "The Normal Elevator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Total Roblox Drama",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "The Final Stand 2",
+          "aliases": [
+            "Final Stand 2"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Tower Battles",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Treasure Hunt Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "All Star Tower Defense",
+          "aliases": [
+            "ASTD"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "A Universal Time",
+          "aliases": [
+            "AUT"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Your Bizarre Adventure",
+          "aliases": [
+            "YBA"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Anime Adventures",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Anime Defenders",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Anime Battle Arena",
+          "aliases": [
+            "ABA"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Southwest Florida",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Driving Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Vehicle Legends",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Car Dealership Tycoon",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "War Tycoon",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Roblox High School",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Rogue Lineage",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Pokemon Brick Bronze",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Apocalypse Rising",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Apocalypse Rising 2",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Armored Patrol",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "A Bizarre Day",
+          "aliases": [
+            "ABD"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Dummies vs Noobs",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Fantastic Frontier",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Field Trip World",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Flicker",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Free Draw",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Innovation Inc. Security",
+          "aliases": [
+            "Innovation Inc"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Loomian Legacy",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Mad Paintball",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Residence Massacre",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Roblox High School 2",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "RoCitizens",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Reason 2 Die",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Rooms",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Stop it Slender",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Super Nostalgia Zone",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Sword Fights on the Heights IV",
+          "aliases": [
+            "Sword Fights on the Heights",
+            "SFOTH"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Sword Fighting Tournament",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "The Plaza",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Tornado Alley Ultimate",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Tower Heroes",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Ultimate Driving: Westover Islands",
+          "aliases": [
+            "Ultimate Driving",
+            "Westover Islands"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Vampire Hunters 3",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Welcome to the Town of Robloxia",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Boxing Beta",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Generic Roleplay Gaem",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Super Blocky Ball",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Tiny Tanks",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Unturned",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "letter-b": {
+      "id": "letter-b",
+      "bucket": "letter",
+      "category": "LETTER B",
+      "text": "Name a Roblox game that starts with the letter B.",
+      "answers": [
+        {
+          "name": "Brookhaven RP",
+          "aliases": [
+            "Brookhaven"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Blox Fruits",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "BedWars",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Welcome to Bloxburg",
+          "aliases": [
+            "Bloxburg"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Blade Ball",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Bee Swarm Simulator",
+          "aliases": [
+            "Bee Swarm"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Blue Lock Rivals",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Build a Boat for Treasure",
+          "aliases": [
+            "Build a Boat"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Break In",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Bad Business",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Big Paintball",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Berry Avenue RP",
+          "aliases": [
+            "Berry Avenue"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Booga Booga",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Break In 2",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Base Battles",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Breaking Point",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Before the Dawn",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Blackhawk Rescue Mission 5",
+          "aliases": [
+            "BRM5"
+          ],
+          "tier": 100
+        },
+        {
+          "name": "Boxing Beta",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "letter-s": {
+      "id": "letter-s",
+      "bucket": "letter",
+      "category": "LETTER S",
+      "text": "Name a Roblox game that starts with the letter S.",
+      "answers": [
+        {
+          "name": "The Strongest Battlegrounds",
+          "aliases": [
+            "Strongest Battlegrounds",
+            "TSB"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Steal a Brainrot",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Sol's RNG",
+          "aliases": [
+            "Sols RNG"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Slap Battles",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Shindo Life",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Sonic Speed Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "SharkBite",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Survive the Killer",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Sakura Stand",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Speed Run 4",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Survive the Disasters",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Swordburst 2",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "SpongeBob Tower Defense",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Specter",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Super Bomb Survival",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Southwest Florida",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Stop it Slender",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Super Nostalgia Zone",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Sword Fights on the Heights IV",
+          "aliases": [
+            "Sword Fights on the Heights",
+            "SFOTH"
+          ],
+          "tier": 100
+        },
+        {
+          "name": "Sword Fighting Tournament",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Super Blocky Ball",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "letter-t": {
+      "id": "letter-t",
+      "bucket": "letter",
+      "category": "LETTER T",
+      "text": "Name a Roblox game that starts with the letter T.",
+      "answers": [
+        {
+          "name": "The Strongest Battlegrounds",
+          "aliases": [
+            "Strongest Battlegrounds",
+            "TSB"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Tower of Hell",
+          "aliases": [
+            "ToH"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Theme Park Tycoon 2",
+          "aliases": [
+            "Theme Park Tycoon"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "The Mimic",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Toilet Tower Defense",
+          "aliases": [
+            "TTD"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Tower Defense Simulator",
+          "aliases": [
+            "TDS"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Treasure Quest",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "The Normal Elevator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Total Roblox Drama",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "The Final Stand 2",
+          "aliases": [
+            "Final Stand 2"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Tower Battles",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Treasure Hunt Simulator",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "The Plaza",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Tornado Alley Ultimate",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Tower Heroes",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Tiny Tanks",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "letter-p": {
+      "id": "letter-p",
+      "bucket": "letter",
+      "category": "LETTER P",
+      "text": "Name a Roblox game that starts with the letter P.",
+      "answers": [
+        {
+          "name": "Pet Simulator 99",
+          "aliases": [
+            "Pet Sim 99",
+            "PS99"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Piggy",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Work at a Pizza Place",
+          "aliases": [
+            "Pizza Place"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Project Slayers",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Pls Donate",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Plants vs Brainrots",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Pressure",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Pets Go",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Phantom Forces",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Prison Life",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Pet Simulator X",
+          "aliases": [
+            "Pet Sim X",
+            "PSX"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Power Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Pet Catchers",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Pilgrammed",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Prison Escape",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Project Pokemon",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Pixel Piece",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Peroxide",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Phighting!",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Paintball",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Pokemon Brick Bronze",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "letter-d": {
+      "id": "letter-d",
+      "bucket": "letter",
+      "category": "LETTER D",
+      "text": "Name a Roblox game that starts with the letter D.",
+      "answers": [
+        {
+          "name": "DOORS",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Dress to Impress",
+          "aliases": [
+            "DTI"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Da Hood",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Dead Rails",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Dandy's World",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Deepwoken",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Driving Empire",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Dragon Blox",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Demonfall",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Dragon Ball Online Generations",
+          "aliases": [
+            "DBOG"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Dungeon Quest",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Dinosaur Simulator",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Doomspire Brickbattle",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Driving Simulator",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Dummies vs Noobs",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "letter-f": {
+      "id": "letter-f",
+      "bucket": "letter",
+      "category": "LETTER F",
+      "text": "Name a Roblox game that starts with the letter F.",
+      "answers": [
+        {
+          "name": "Flood Escape 2",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Fisch",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Forsaken",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Flee the Facility",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Fruit Battlegrounds",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Fashion Famous",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Fling Things and People",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Football Fusion 2",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Firework Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Flood Escape",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "The Final Stand 2",
+          "aliases": [
+            "Final Stand 2"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Fantastic Frontier",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Field Trip World",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Flicker",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Free Draw",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "letter-m": {
+      "id": "letter-m",
+      "bucket": "letter",
+      "category": "LETTER M",
+      "text": "Name a Roblox game that starts with the letter M.",
+      "answers": [
+        {
+          "name": "Murder Mystery 2",
+          "aliases": [
+            "MM2"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "MeepCity",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Miner's Haven",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Mining Simulator 2",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Midnight Racing: Tokyo",
+          "aliases": [
+            "Midnight Racing"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Mad City",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Muscle Legends",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Mining Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Murderers vs Sheriffs Duels",
+          "aliases": [
+            "MvsD"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Mega Easy Obby",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Mad Paintball",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "letter-r": {
+      "id": "letter-r",
+      "bucket": "letter",
+      "category": "LETTER R",
+      "text": "Name a Roblox game that starts with the letter R.",
+      "answers": [
+        {
+          "name": "Rivals",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Royale High",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Rate My Avatar",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Restaurant Tycoon 2",
+          "aliases": [
+            "Restaurant Tycoon"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Retail Tycoon 2",
+          "aliases": [
+            "Retail Tycoon"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Rise of Nations",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Regretevator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Roblox High School",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Rogue Lineage",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Residence Massacre",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Roblox High School 2",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "RoCitizens",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Reason 2 Die",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Rooms",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "letter-a": {
+      "id": "letter-a",
+      "bucket": "letter",
+      "category": "LETTER A",
+      "text": "Name a Roblox game that starts with the letter A.",
+      "answers": [
+        {
+          "name": "Adopt Me!",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Arsenal",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Apeirophobia",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Anime Vanguards",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Anime Last Stand",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Arcane Odyssey",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Anime Fighters Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "A One Piece Game",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Arm Wrestle Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "All Star Tower Defense",
+          "aliases": [
+            "ASTD"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "A Universal Time",
+          "aliases": [
+            "AUT"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Anime Adventures",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Anime Defenders",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Anime Battle Arena",
+          "aliases": [
+            "ABA"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Apocalypse Rising",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Apocalypse Rising 2",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Armored Patrol",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "A Bizarre Day",
+          "aliases": [
+            "ABD"
+          ],
+          "tier": 100
+        }
+      ]
+    },
+    "blox-fruits": {
+      "id": "blox-fruits",
+      "bucket": "collection",
+      "category": "BLOX FRUITS",
+      "text": "Name a fruit in Blox Fruits.",
+      "answers": [
+        {
+          "name": "Rocket",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Spin",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Chop",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Spring",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Bomb",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Smoke",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Spike",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Flame",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Falcon",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Ice",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Sand",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Dark",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Diamond",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Light",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Rubber",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Barrier",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Ghost",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Magma",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Quake",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Buddha",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Love",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Spider",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Sound",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Phoenix",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Portal",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Rumble",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Pain",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Blizzard",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Gravity",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Mammoth",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "T-Rex",
+          "aliases": [
+            "Trex",
+            "T Rex"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Dough",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Shadow",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Venom",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Control",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Spirit",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Gas",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Dragon",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Leopard",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Kitsune",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Yeti",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "adopt-me-pets": {
+      "id": "adopt-me-pets",
+      "bucket": "collection",
+      "category": "ADOPT ME",
+      "text": "Name a pet in Adopt Me.",
+      "answers": [
+        {
+          "name": "Dog",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Cat",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Rabbit",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Chicken",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Cow",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Pig",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Pony",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Red Panda",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Robin",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Otter",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Buffalo",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Husky",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Beaver",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Snow Puma",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Fennec Fox",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Dingo",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Chocolate Labrador",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Bandicoot",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Triceratops",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Ground Sloth",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Tasmanian Tiger",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Unicorn",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Dragon",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Griffin",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Cerberus",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Guardian Lion",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Metal Ox",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Golden Dragon",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Robo Dog",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "T-Rex",
+          "aliases": [
+            "Trex",
+            "T Rex"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Dodo",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Snow Owl",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Turtle",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Kangaroo",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Frost Fury",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Queen Bee",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "King Bee",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Monkey King",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Albino Monkey",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Skele-Rex",
+          "aliases": [
+            "Skelerex",
+            "Skele Rex"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Owl",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Parrot",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Crow",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Evil Unicorn",
+          "aliases": [
+            "Evil Uni"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Arctic Reindeer",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Giraffe",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Bat Dragon",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Shadow Dragon",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Frost Dragon",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Kitsune",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "luau": {
+      "id": "luau",
+      "bucket": "collection",
+      "category": "SCRIPTING",
+      "text": "Name a Luau keyword, type, or built-in global.",
+      "answers": [
+        {
+          "name": "function",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "local",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "if",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "end",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "true",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "false",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "nil",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "print",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "then",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "else",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "elseif",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "for",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "while",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "do",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "return",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "and",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "or",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "not",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "string",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "number",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "boolean",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "table",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "repeat",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "until",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "break",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "in",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "continue",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "type",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "typeof",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "tostring",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "tonumber",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "pairs",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "ipairs",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "warn",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "error",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "pcall",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "wait",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "math",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "task",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "select",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "next",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "self",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "spawn",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "delay",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "tick",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "time",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "require",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "assert",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "xpcall",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "setmetatable",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "getmetatable",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "rawget",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "rawset",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "unpack",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "coroutine",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "os",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "debug",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "utf8",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "bit32",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Random",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "DateTime",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Instance",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Vector3",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Vector2",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "CFrame",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "UDim",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "UDim2",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Color3",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "BrickColor",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "TweenInfo",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Enum",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Ray",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Region3",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "any",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "unknown",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "never",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "shared",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "script",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "workspace",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "game",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "plugin",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "userdata",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "thread",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "buffer",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "vector",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "NumberRange",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "NumberSequence",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "ColorSequence",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "rawequal",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "rawlen",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "newproxy",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "collectgarbage",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "gcinfo",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "export",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "getfenv",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "setfenv",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "stats",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "version",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "printidentity",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "PluginManager",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "UserSettings",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "avatar-items": {
+      "id": "avatar-items",
+      "bucket": "collection",
+      "category": "AVATAR",
+      "text": "Name a type of Roblox avatar item.",
+      "answers": [
+        {
+          "name": "Hat",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Hair",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Face",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Shirt",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Pants",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "T-Shirt",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Jacket",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Glasses",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Dress",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Sweater",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Skirt",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Shorts",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Backpack",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Wings",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Gear",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Face Accessory",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Neck Accessory",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Shoulder Accessory",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Back Accessory",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Waist Accessory",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Front Accessory",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Bundle",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Emote",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Animation",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Layered Clothing",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Head",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Body Part",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Package",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Classic Clothing",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Limited",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Limited U",
+          "aliases": [
+            "Limited Unique"
+          ],
+          "tier": 100
+        },
+        {
+          "name": "UGC",
+          "aliases": [
+            "User Generated Content"
+          ],
+          "tier": 100
+        },
+        {
+          "name": "Dynamic Head",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Outfit",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "genres": {
+      "id": "genres",
+      "bucket": "collection",
+      "category": "GENRE",
+      "text": "Name a type of Roblox game genre.",
+      "answers": [
+        {
+          "name": "Obby",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Tycoon",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Simulator",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Roleplay",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Horror",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Fighting",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Shooter",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Parkour",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "RPG",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Survival",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Hangout",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Tower Defense",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Battlegrounds",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Racing",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Sports",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Clicker",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "PvP",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Sandbox",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Adventure",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Idle",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Strategy",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Puzzle",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Board Game",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Battle Royale",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Open World",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Farming",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Party",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Music",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Platformer",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Trading",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "PvE",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Action",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Simulation",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Trivia",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Quiz",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "RNG",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Incremental",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Roguelike",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Visual Novel",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "MMORPG",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Card Game",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Stealth",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Driving",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Mining",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Fishing",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Rhythm",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Story",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Comedy",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Exploration",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Social Deduction",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Dungeon Crawler",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Extraction",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Auto Battler",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Hero Shooter",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "studio-services": {
+      "id": "studio-services",
+      "bucket": "collection",
+      "category": "STUDIO",
+      "text": "Name a service in Roblox Studio.",
+      "answers": [
+        {
+          "name": "Workspace",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Players",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Lighting",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "ReplicatedStorage",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "ServerStorage",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "ServerScriptService",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "StarterGui",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "StarterPack",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "StarterPlayer",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "ReplicatedFirst",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "SoundService",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "TweenService",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "RunService",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Debris",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "HttpService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "DataStoreService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "MarketplaceService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "TeleportService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "CollectionService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "PathfindingService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "PhysicsService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "UserInputService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "ContextActionService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "TextService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "ChatService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Teams",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "BadgeService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "InsertService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "ContentProvider",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "GuiService",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "MemoryStoreService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "MessagingService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "GroupService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "PolicyService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "SocialService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "LocalizationService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "HapticService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "VRService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "AnalyticsService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "AssetService",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "ChangeHistoryService",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "ScriptContext",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "LogService",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Selection",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "GeometryService",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "MaterialService",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "AudioService",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "horror": {
+      "id": "horror",
+      "bucket": "themed",
+      "category": "HORROR",
+      "text": "Name a Roblox horror game.",
+      "answers": [
+        {
+          "name": "DOORS",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Piggy",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "The Mimic",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Evade",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Forsaken",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Flee the Facility",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Pressure",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Apeirophobia",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Grace",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Dandy's World",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Specter",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Rooms",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Survive the Killer",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Before the Dawn",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Guts & Blackpowder",
+          "aliases": [
+            "G&B"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Flicker",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Residence Massacre",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Stop it Slender",
+          "aliases": [],
+          "tier": 85
+        }
+      ]
+    },
+    "simulator": {
+      "id": "simulator",
+      "bucket": "themed",
+      "category": "SIMULATOR",
+      "text": "Name a Roblox game with \"Simulator\" in its name.",
+      "answers": [
+        {
+          "name": "Pet Simulator 99",
+          "aliases": [
+            "Pet Sim 99"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Bee Swarm Simulator",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Pet Simulator X",
+          "aliases": [
+            "Pet Sim X"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Pet Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Mining Simulator 2",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Clicker Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Sonic Speed Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Anime Fighters Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Power Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Arm Wrestle Simulator",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Treasure Hunt Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Firework Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Mining Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Dinosaur Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Weight Lifting Simulator",
+          "aliases": [],
+          "tier": 60
+        }
+      ]
+    },
+    "classic": {
+      "id": "classic",
+      "bucket": "themed",
+      "category": "CLASSIC",
+      "text": "Name a classic Roblox game from the 2010s.",
+      "answers": [
+        {
+          "name": "Work at a Pizza Place",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Natural Disaster Survival",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Jailbreak",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Murder Mystery 2",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Prison Life",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Flood Escape",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Flood Escape 2",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "MeepCity",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Theme Park Tycoon 2",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Epic Minigames",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Booga Booga",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Doomspire Brickbattle",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Crossroads",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Reason 2 Die",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Apocalypse Rising",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Paintball",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Welcome to the Town of Robloxia",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Sword Fights on the Heights IV",
+          "aliases": [
+            "Sword Fights on the Heights",
+            "SFOTH"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "Sword Fighting Tournament",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Stop it Slender",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Before the Dawn",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Speed Run 4",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Lumber Tycoon 2",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Super Bomb Survival",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Mad Paintball",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "The Normal Elevator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Dungeon Quest",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Treasure Quest",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Vampire Hunters 3",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Survive the Disasters",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Ultimate Driving",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "RoCitizens",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Field Trip World",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Innovation Inc. Security",
+          "aliases": [
+            "Innovation Inc"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "The Plaza",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Roblox High School",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Super Nostalgia Zone",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Unturned",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Tiny Tanks",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Super Blocky Ball",
+          "aliases": [],
+          "tier": 100
+        },
+        {
+          "name": "Generic Roleplay Gaem",
+          "aliases": [],
+          "tier": 100
+        }
+      ]
+    },
+    "anime": {
+      "id": "anime",
+      "bucket": "themed",
+      "category": "ANIME",
+      "text": "Name a Roblox game based on an anime.",
+      "answers": [
+        {
+          "name": "The Strongest Battlegrounds",
+          "aliases": [
+            "Strongest Battlegrounds"
+          ],
+          "tier": 10
+        },
+        {
+          "name": "Blox Fruits",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Blue Lock Rivals",
+          "aliases": [],
+          "tier": 15
+        },
+        {
+          "name": "Jujutsu Shenanigans",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Jujutsu Infinite",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Heroes Battlegrounds",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Project Slayers",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Grand Piece Online",
+          "aliases": [
+            "GPO"
+          ],
+          "tier": 30
+        },
+        {
+          "name": "King Legacy",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Fruit Battlegrounds",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "A One Piece Game",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Dragon Blox",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Demonfall",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Haikyuu Legends",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Shindo Life",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Sakura Stand",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Anime Vanguards",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Anime Last Stand",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Anime Adventures",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "All Star Tower Defense",
+          "aliases": [
+            "ASTD"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "A Universal Time",
+          "aliases": [
+            "AUT"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Your Bizarre Adventure",
+          "aliases": [
+            "YBA"
+          ],
+          "tier": 60
+        },
+        {
+          "name": "Anime Battle Arena",
+          "aliases": [
+            "ABA"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Pixel Piece",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Peroxide",
+          "aliases": [],
+          "tier": 85
+        },
+        {
+          "name": "Dragon Ball Online Generations",
+          "aliases": [
+            "DBOG"
+          ],
+          "tier": 85
+        },
+        {
+          "name": "Anime Defenders",
+          "aliases": [],
+          "tier": 85
+        }
+      ]
+    },
+    "driving": {
+      "id": "driving",
+      "bucket": "themed",
+      "category": "DRIVING",
+      "text": "Name a Roblox game about cars or driving.",
+      "answers": [
+        {
+          "name": "Car Crushers 2",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Driving Empire",
+          "aliases": [],
+          "tier": 10
+        },
+        {
+          "name": "Midnight Racing: Tokyo",
+          "aliases": [
+            "Midnight Racing"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Emergency Response: Liberty County",
+          "aliases": [
+            "ERLC"
+          ],
+          "tier": 15
+        },
+        {
+          "name": "Greenville",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Vehicle Legends",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Emergency Hamburg",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "A Dusty Trip",
+          "aliases": [],
+          "tier": 30
+        },
+        {
+          "name": "Car Dealership Tycoon",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Southwest Florida",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Driving Simulator",
+          "aliases": [],
+          "tier": 60
+        },
+        {
+          "name": "Ultimate Driving: Westover Islands",
+          "aliases": [
+            "Ultimate Driving",
+            "Westover Islands"
+          ],
+          "tier": 85
+        }
+      ]
+    }
+  }
+}
