@@ -1,8 +1,8 @@
 {
-  "name": "noob-depths",
+  "name": "robllion",
   "version": "0.1.0-alpha",
   "private": true,
-  "description": "Noob Depths — a daily Roblox rarity trivia game. Name the rarest answer and dig deeper.",
+  "description": "Robllion — a daily Roblox rarity trivia game. Name the rarest answer and dig deeper.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Robllion — the daily Roblox rarity game</title>
+  <meta name="description" content="Name the Roblox answer nobody else will think of. 7 prompts, 25 seconds each, rarer answers dig deeper. Free daily trivia, no account needed.">
+  <meta name="theme-color" content="#191A1F">
+  <meta property="og:title" content="Robllion — the daily Roblox rarity game">
+  <meta property="og:description" content="Out-obscure the internet. Name the rarest Roblox answer and dig deeper — 7 prompts, 25 seconds each.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://robllion.freesrv.com/">
+  <link rel="canonical" href="https://robllion.freesrv.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/montserrat-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/base.css?v=0.1.0a2">
+  <link rel="stylesheet" href="/css/play.css?v=0.1.0a2">
+</head>
+<body data-view="landing">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="/" data-link aria-label="Robllion — home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs>
+            <linearGradient id="markGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#00A2FF"/><stop offset="1" stop-color="#335FFF"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="13" width="32" height="24" rx="6" fill="url(#markGrad)"/>
+          <rect x="4" y="25" width="32" height="5" fill="rgba(8,14,40,.22)"/>
+          <rect x="9" y="6" width="8" height="8" rx="2.5" fill="#F7F7F8"/>
+          <rect x="23" y="6" width="8" height="8" rx="2.5" fill="#F7F7F8"/>
+          <circle cx="14" cy="24" r="2.2" fill="#fff"/>
+          <circle cx="26" cy="24" r="2.2" fill="#fff"/>
+          <path d="M14.5 29.5c2.6 2.6 8.4 2.6 11 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-word">ROB<span class="brand-accent">LLION</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a class="nav-link" href="/how-to-play" data-link>How to play</a>
+        <a class="btn btn-primary btn-sm" href="/play" data-link>Play <span class="hide-sm">today's </span>dive</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ LANDING VIEW ============ -->
+    <section class="view view-landing" id="view-landing" data-view-panel="landing">
+
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="eyebrow eyebrow-pill"><span class="pulse-dot" aria-hidden="true"></span> Dive #<span data-bind="diveNumber">—</span> · <span data-bind="dateLabel">today</span></span>
+            <span class="streak-chip" id="streakChip" hidden>🔥 <span id="streakCount">1</span>-day streak</span>
+          </div>
+          <h1 class="hero-title">Out-obscure the <span class="grad-text">internet.</span></h1>
+          <p class="hero-sub">Name the Roblox answer nobody else will think of. The rarer your answer, the deeper you dig — 7 prompts, 25 seconds each.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="/play" data-link id="heroPlayBtn">
+              <span data-bind="heroCtaLabel">Play today's dive</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <button class="btn btn-ghost btn-lg" type="button" data-action="play-endless">Practice endless</button>
+          </div>
+          <ul class="hero-facts" aria-label="Game facts">
+            <li style="--dot:#00A2FF">Free</li>
+            <li style="--dot:#00B06F">No account</li>
+            <li style="--dot:#F2BA2A">3 minutes</li>
+            <li style="--dot:#DF281F">New dive daily</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="mosaic">
+
+            <div class="tile tile-spawn">
+              <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#0FA3FF"/><stop offset="1" stop-color="#8FE2FF"/>
+                  </linearGradient>
+                </defs>
+                <rect width="200" height="200" fill="url(#gSky)"/>
+                <circle cx="158" cy="40" r="30" fill="#FFE066" opacity=".28"/>
+                <circle cx="158" cy="40" r="19" fill="#FFE066"/>
+                <g fill="#fff" opacity=".9">
+                  <rect x="20" y="46" width="46" height="12" rx="6"/>
+                  <rect x="34" y="34" width="34" height="14" rx="7"/>
+                  <rect x="104" y="72" width="38" height="10" rx="5" opacity=".7"/>
+                </g>
+                <rect x="0" y="118" width="200" height="82" fill="#00A85A"/>
+                <g>
+                  <rect x="0" y="118" width="66" height="14" fill="#27D07E"/>
+                  <rect x="66" y="118" width="68" height="14" fill="#1BC473"/>
+                  <rect x="134" y="118" width="66" height="14" fill="#27D07E"/>
+                </g>
+                <g fill="#6BE8AB">
+                  <rect x="12" y="140" width="18" height="18" rx="5"/>
+                  <rect x="158" y="142" width="20" height="20" rx="5"/>
+                  <rect x="78" y="162" width="22" height="22" rx="6"/>
+                </g>
+                <g fill="#0B8F4D" opacity=".55">
+                  <rect x="12" y="144" width="18" height="6" rx="3"/>
+                  <rect x="158" y="146" width="20" height="6" rx="3"/>
+                  <rect x="78" y="166" width="22" height="6" rx="3"/>
+                </g>
+                <rect x="16" y="96" width="62" height="16" rx="5" fill="#FF7A59"/>
+                <rect x="16" y="106" width="62" height="7" rx="3" fill="#D95A3C"/>
+                <g>
+                  <ellipse cx="100" cy="177" rx="32" ry="7" fill="rgba(0,0,0,.18)"/>
+                  <rect x="82" y="146" width="15" height="27" rx="3" fill="#3BB33B"/>
+                  <rect x="103" y="146" width="15" height="27" rx="3" fill="#2F9E2F"/>
+                  <rect x="78" y="112" width="44" height="40" rx="5" fill="#2D6BFF"/>
+                  <rect x="63" y="114" width="14" height="35" rx="5" fill="#F2C14E"/>
+                  <rect x="123" y="114" width="14" height="35" rx="5" fill="#F2C14E"/>
+                  <rect x="78" y="70" width="44" height="44" rx="10" fill="#F7CD4B"/>
+                  <rect x="81" y="73" width="38" height="10" rx="5" fill="#FFE07A" opacity=".7"/>
+                  <circle cx="92" cy="93" r="3.4" fill="#121215"/>
+                  <circle cx="108" cy="93" r="3.4" fill="#121215"/>
+                  <path d="M92 102c4 5 12 5 16 0" stroke="#121215" stroke-width="3" fill="none" stroke-linecap="round"/>
+                </g>
+              </svg>
+              <div class="tile-meta"><span class="tile-name">Spawn</span><span class="tile-tag">Layer 1</span></div>
+            </div>
+
+            <div class="tile tile-obby">
+              <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="gObby" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#FF8ADB"/>
+                  </linearGradient>
+                </defs>
+                <rect width="200" height="200" fill="url(#gObby)"/>
+                <circle cx="28" cy="28" r="30" fill="#fff" opacity=".14"/>
+                <circle cx="176" cy="76" r="44" fill="#fff" opacity=".14"/>
+                <g>
+                  <rect x="16" y="152" width="76" height="16" rx="5" fill="#FF4D8D"/>
+                  <rect x="16" y="162" width="76" height="10" rx="4" fill="#C9306A"/>
+                </g>
+                <g>
+                  <rect x="96" y="124" width="72" height="16" rx="5" fill="#FFD23F"/>
+                  <rect x="96" y="134" width="72" height="10" rx="4" fill="#D2A01E"/>
+                </g>
+                <g>
+                  <rect x="38" y="88" width="74" height="16" rx="5" fill="#3EE0A1"/>
+                  <rect x="38" y="98" width="74" height="10" rx="4" fill="#1FA875"/>
+                </g>
+                <g>
+                  <rect x="118" y="54" width="64" height="16" rx="5" fill="#00C2FF"/>
+                  <rect x="118" y="64" width="64" height="10" rx="4" fill="#078FC2"/>
+                </g>
+                <g stroke="#fff" stroke-width="5" opacity=".85" stroke-linecap="round">
+                  <line x1="68" y1="152" x2="68" y2="104"/>
+                  <line x1="82" y1="152" x2="82" y2="104"/>
+                  <line x1="68" y1="140" x2="82" y2="140"/>
+                  <line x1="68" y1="124" x2="82" y2="124"/>
+                  <line x1="68" y1="110" x2="82" y2="110"/>
+                </g>
+                <g>
+                  <rect x="140" y="26" width="4" height="28" rx="2" fill="#fff"/>
+                  <path d="M144 26l20 6-20 7z" fill="#FFE066"/>
+                </g>
+                <g>
+                  <rect x="106" y="72" width="26" height="21" rx="6" fill="#F7CD4B"/>
+                  <circle cx="114" cy="81" r="2.2" fill="#121215"/>
+                  <circle cx="124" cy="81" r="2.2" fill="#121215"/>
+                  <path d="M114 86.5c3 3 7 3 10 0" stroke="#121215" stroke-width="2" fill="none" stroke-linecap="round"/>
+                  <rect x="109" y="93" width="20" height="17" rx="4" fill="#DF281F"/>
+                  <rect x="107" y="95" width="5" height="12" rx="2.5" fill="#F2C14E"/>
+                  <rect x="126" y="95" width="5" height="12" rx="2.5" fill="#F2C14E"/>
+                </g>
+                <g fill="#fff">
+                  <rect x="28" y="60" width="6" height="6" rx="1.5"/>
+                  <rect x="178" y="112" width="6" height="6" rx="1.5"/>
+                  <rect x="58" y="28" width="5" height="5" rx="1.5" opacity=".7"/>
+                </g>
+              </svg>
+              <div class="tile-meta"><span class="tile-name">Obby</span><span class="tile-tag">Layer 3</span></div>
+            </div>
+
+            <div class="tile tile-tycoon">
+              <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="gTycoon" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FF9A1F"/><stop offset="1" stop-color="#FFD66B"/>
+                  </linearGradient>
+                </defs>
+                <rect width="200" height="200" fill="url(#gTycoon)"/>
+                <circle cx="152" cy="44" r="52" fill="#FFE066" opacity=".25"/>
+                <circle cx="152" cy="44" r="32" fill="#FFE066"/>
+                <rect x="98" y="56" width="20" height="36" rx="4" fill="#3A4160"/>
+                <circle cx="108" cy="46" r="10" fill="#fff" opacity=".92"/>
+                <circle cx="124" cy="34" r="7" fill="#fff" opacity=".72"/>
+                <rect x="24" y="86" width="106" height="66" rx="7" fill="#23283B"/>
+                <rect x="24" y="86" width="106" height="10" rx="5" fill="#39E0C8" opacity=".0"/>
+                <rect x="34" y="98" width="22" height="18" rx="4" fill="#FFE066"/>
+                <rect x="65" y="98" width="22" height="18" rx="4" fill="#FFE066"/>
+                <rect x="96" y="98" width="22" height="18" rx="4" fill="#FFE066"/>
+                <rect x="44" y="124" width="28" height="28" rx="4" fill="#00B06F"/>
+                <rect x="84" y="124" width="28" height="28" rx="4" fill="#00A2FF"/>
+                <g>
+                  <circle cx="154" cy="104" r="15" fill="#FFD23F" stroke="#E0A800" stroke-width="4"/>
+                  <rect x="150" y="98" width="8" height="12" rx="2" fill="#E0A800" transform="rotate(20 154 104)"/>
+                </g>
+                <circle cx="172" cy="130" r="11" fill="#FFD23F" stroke="#E0A800" stroke-width="3.5"/>
+                <circle cx="140" cy="134" r="8" fill="#FFE98A" stroke="#E0A800" stroke-width="3"/>
+                <rect x="0" y="152" width="200" height="48" fill="#B45309"/>
+                <rect x="0" y="152" width="200" height="9" fill="#E07A1F"/>
+                <g>
+                  <rect x="40" y="140" width="18" height="14" rx="3" fill="#FF5A5A"/>
+                  <rect x="86" y="140" width="18" height="14" rx="3" fill="#00D084"/>
+                  <rect x="132" y="140" width="18" height="14" rx="3" fill="#4DA3FF"/>
+                </g>
+                <rect x="16" y="166" width="168" height="10" rx="5" fill="#1B1E2B"/>
+                <g fill="#3A4160">
+                  <circle cx="32" cy="171" r="5"/><circle cx="60" cy="171" r="5"/><circle cx="88" cy="171" r="5"/>
+                  <circle cx="116" cy="171" r="5"/><circle cx="144" cy="171" r="5"/><circle cx="172" cy="171" r="5"/>
+                </g>
+              </svg>
+              <div class="tile-meta"><span class="tile-name">Tycoon</span><span class="tile-tag">Layer 4</span></div>
+            </div>
+
+            <div class="tile tile-void">
+              <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="gVoid" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#17103F"/><stop offset="1" stop-color="#3B1D8E"/>
+                  </linearGradient>
+                </defs>
+                <rect width="200" height="200" fill="url(#gVoid)"/>
+                <g fill="#fff">
+                  <rect x="18" y="24" width="5" height="5" rx="1.5" opacity=".9"/>
+                  <rect x="54" y="50" width="4" height="4" rx="1.2" opacity=".6"/>
+                  <rect x="176" y="32" width="6" height="6" rx="1.8" opacity=".8"/>
+                  <rect x="154" y="86" width="4" height="4" rx="1.2" opacity=".5"/>
+                  <rect x="26" y="98" width="5" height="5" rx="1.5" opacity=".7"/>
+                  <rect x="184" y="134" width="4" height="4" rx="1.2" opacity=".5"/>
+                  <rect x="96" y="18" width="4" height="4" rx="1.2" opacity=".6"/>
+                  <rect x="132" y="12" width="3" height="3" rx="1" opacity=".7"/>
+                  <rect x="12" y="152" width="4" height="4" rx="1.2" opacity=".5"/>
+                  <rect x="106" y="112" width="4" height="4" rx="1.2" opacity=".6"/>
+                </g>
+                <ellipse cx="100" cy="132" rx="78" ry="32" fill="#5B3BFF" opacity=".4"/>
+                <ellipse cx="100" cy="132" rx="58" ry="22" fill="#8B6CFF" opacity=".5"/>
+                <ellipse cx="100" cy="132" rx="38" ry="13" fill="#C7B8FF" opacity=".72"/>
+                <ellipse cx="100" cy="132" rx="19" ry="6" fill="#fff" opacity=".9"/>
+                <g>
+                  <rect x="20" y="112" width="32" height="23" rx="5" fill="#00A2FF"/>
+                  <rect x="20" y="116" width="32" height="6" rx="3" fill="#63CBFF" opacity=".8"/>
+                  <rect x="25" y="92" width="23" height="20" rx="5" fill="#FF4D8D"/>
+                  <rect x="25" y="96" width="23" height="5" rx="2.5" fill="#FF8FB5" opacity=".8"/>
+                  <rect x="31" y="76" width="14" height="16" rx="4" fill="#FFD23F"/>
+                </g>
+                <g>
+                  <rect x="150" y="62" width="27" height="21" rx="5" fill="#00D084"/>
+                  <rect x="150" y="66" width="27" height="5" rx="2.5" fill="#6FE8BC" opacity=".8"/>
+                  <rect x="160" y="44" width="16" height="18" rx="4" fill="#FF7A59" transform="rotate(12 168 53)"/>
+                </g>
+                <g transform="rotate(-14 60 42)">
+                  <rect x="46" y="26" width="26" height="23" rx="6" fill="#F7CD4B"/>
+                  <circle cx="55" cy="37" r="2.3" fill="#121215"/>
+                  <circle cx="64" cy="37" r="2.3" fill="#121215"/>
+                  <path d="M55.5 43c2.6 2.5 5.8 2.5 8.4 0" stroke="#121215" stroke-width="2" fill="none" stroke-linecap="round"/>
+                </g>
+              </svg>
+              <div class="tile-meta"><span class="tile-name">The Void</span><span class="tile-tag">Layer 7</span></div>
+            </div>
+          </div>
+
+          <div class="float-chip chip-a">
+            <span class="swatch tier-pro" aria-hidden="true"></span>
+            <span><strong>Pro</strong> · +600 studs</span>
+          </div>
+          <div class="float-chip chip-b">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M14.5 3.5l6 6-2.2 2.2-1.6-1.6-7.9 7.9-1.3 3.3-2.3-2.3 3.3-1.3 7.9-7.9-1.6-1.6z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+            <span>4,210 studs</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOW IT WORKS -->
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">How it works</p>
+            <h2 class="section-title" id="how-title">Three minutes. Seven prompts.<br>One deep dive.</h2>
+          </div>
+          <p class="section-sub">No multiple choice, no lobbies, no sign-up. Just you and the first answer that comes to mind — then the better one.</p>
+        </div>
+        <div class="steps">
+          <article class="step step-1">
+            <svg class="step-art" viewBox="0 0 360 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <circle cx="292" cy="66" r="92" fill="rgba(255,255,255,.14)"/>
+              <circle cx="292" cy="66" r="60" fill="rgba(255,255,255,.1)"/>
+              <g transform="rotate(8 280 122)">
+                <rect x="226" y="68" width="104" height="104" rx="22" fill="rgba(10,20,70,.24)"/>
+                <text x="252" y="138" font-family="Montserrat, Arial, sans-serif" font-size="54" font-weight="800" fill="#fff" opacity=".85">A</text>
+                <rect x="298" y="98" width="16" height="44" rx="6" fill="#FFE066"/>
+              </g>
+              <g fill="rgba(255,255,255,.18)">
+                <rect x="30" y="34" width="42" height="42" rx="12"/>
+                <rect x="80" y="54" width="26" height="26" rx="8"/>
+              </g>
+            </svg>
+            <span class="step-num">01</span>
+            <div class="step-content">
+              <h3 class="step-title">Type the first answer</h3>
+              <p class="step-text">7 Roblox prompts, 25 seconds each. If it fits, type it — then see how rare it was.</p>
+            </div>
+          </article>
+
+          <article class="step step-2">
+            <svg class="step-art" viewBox="0 0 360 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <circle cx="300" cy="60" r="86" fill="rgba(255,255,255,.12)"/>
+              <g opacity=".92">
+                <rect x="44" y="248" width="82" height="30" rx="8" fill="rgba(4,60,40,.35)"/>
+                <rect x="120" y="212" width="82" height="30" rx="8" fill="rgba(4,60,40,.4)"/>
+                <rect x="196" y="176" width="82" height="30" rx="8" fill="rgba(4,60,40,.45)"/>
+                <rect x="230" y="118" width="60" height="60" rx="14" fill="rgba(255,255,255,.25)"/>
+                <circle cx="250" cy="144" r="4.5" fill="#fff"/>
+                <circle cx="270" cy="144" r="4.5" fill="#fff"/>
+                <path d="M250 156c6 6 14 6 20 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <path d="M258 104l14-20 14 20" fill="none" stroke="#FFE066" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </svg>
+            <span class="step-num">02</span>
+            <div class="step-content">
+              <h3 class="step-title">Rarer goes deeper</h3>
+              <p class="step-text">The obvious answer earns 10. A deep cut earns 100. Rarer answers drop you further.</p>
+            </div>
+          </article>
+
+          <article class="step step-3">
+            <svg class="step-art" viewBox="0 0 360 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <g fill="#fff" opacity=".7">
+                <rect x="42" y="46" width="7" height="7" rx="2"/><rect x="210" y="34" width="5" height="5" rx="1.5"/>
+                <rect x="320" y="70" width="6" height="6" rx="2"/><rect x="110" y="96" width="5" height="5" rx="1.5" opacity=".5"/>
+                <rect x="286" y="150" width="4" height="4" rx="1.2" opacity=".5"/>
+              </g>
+              <ellipse cx="250" cy="214" rx="120" ry="44" fill="#8B6CFF" opacity=".35"/>
+              <ellipse cx="250" cy="214" rx="86" ry="30" fill="#B7A4FF" opacity=".45"/>
+              <ellipse cx="250" cy="214" rx="54" ry="18" fill="#E4DCFF" opacity=".7"/>
+              <g transform="rotate(-14 120 150)">
+                <rect x="92" y="122" width="58" height="52" rx="14" fill="#F7CD4B"/>
+                <circle cx="112" cy="146" r="5" fill="#121215"/><circle cx="132" cy="146" r="5" fill="#121215"/>
+                <path d="M113 158c6 6 13 6 19 0" stroke="#121215" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+              </g>
+              <g fill="rgba(255,255,255,.16)">
+                <rect x="46" y="234" width="44" height="34" rx="8"/>
+                <rect x="300" y="96" width="34" height="28" rx="7"/>
+              </g>
+            </svg>
+            <span class="step-num">03</span>
+            <div class="step-content">
+              <h3 class="step-title">Reach The Void</h3>
+              <p class="step-text">Every point is 10 studs. A perfect dive puts you 7,000 studs deep, in Layer 7.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TIER LADDER -->
+      <section class="section" id="tiers" aria-labelledby="tiers-title">
+        <div class="tier-band">
+          <div class="section-head">
+            <div>
+              <p class="section-eyebrow">The rarity ladder</p>
+              <h2 class="section-title" id="tiers-title">Rarity is the whole game.</h2>
+            </div>
+            <p class="section-sub">Every recognized answer lands in one of six tiers. Obvious answers are fine. Rare ones are how you get to The Void.</p>
+          </div>
+          <div class="tier-grid" id="tierLadder"></div>
+        </div>
+      </section>
+
+      <!-- CLOSING CTA WITH SIGN-UP-STYLE DIVE PASS -->
+      <section class="section" aria-labelledby="cta-title">
+        <div class="cta-band">
+          <div class="cta-copy">
+            <p class="section-eyebrow">Today's dive is live</p>
+            <h2 class="section-title" id="cta-title">Ready to dig?</h2>
+            <p class="cta-text">Everyone gets the same seven prompts. One ranked attempt a day. Share your depth, then come back tomorrow for a fresh set.</p>
+            <ul class="cta-points">
+              <li><span class="tick" aria-hidden="true">✓</span> Same prompts for every player</li>
+              <li><span class="tick" aria-hidden="true">✓</span> Typed answers, not multiple choice</li>
+              <li><span class="tick" aria-hidden="true">✓</span> Endless practice when you're hooked</li>
+            </ul>
+          </div>
+
+          <div class="dive-pass">
+            <div class="pass-head">
+              <span class="pass-badge">DAILY</span>
+              <h3 class="pass-title">Dive Pass</h3>
+            </div>
+            <div class="pass-field-group">
+              <span class="pass-label" id="passLabelDive">Today's dive</span>
+              <div class="pass-field" aria-labelledby="passLabelDive"><span id="passDive">#—</span><span class="pass-field-side" id="passDate">—</span></div>
+            </div>
+            <div class="pass-row">
+              <div class="pass-field-group">
+                <span class="pass-label" id="passLabelPrompts">Prompts</span>
+                <div class="pass-field" aria-labelledby="passLabelPrompts"><span>7</span><span class="pass-field-side">one shot</span></div>
+              </div>
+              <div class="pass-field-group">
+                <span class="pass-label" id="passLabelTimer">Timer</span>
+                <div class="pass-field" aria-labelledby="passLabelTimer"><span>25s</span><span class="pass-field-side">each</span></div>
+              </div>
+            </div>
+            <a class="btn btn-primary btn-lg btn-block" href="/play" data-link>
+              <span data-bind="heroCtaLabel">Play today's dive</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <p class="pass-fineprint">No account needed. Saved on this device only.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============ HOW TO PLAY VIEW ============ -->
+    <section class="view view-page" id="view-guide" data-view-panel="guide" hidden>
+      <div class="page-wrap">
+        <a class="back-link" href="/" data-link><span aria-hidden="true">←</span> Back home</a>
+        <p class="eyebrow eyebrow-pill">How to play</p>
+        <h1 class="page-title">Three minutes to <span class="grad-text">The Void.</span></h1>
+        <p class="page-lead">Robllion is a daily Roblox rarity game. Everyone gets the same seven prompts. Type the first valid answer that comes to mind — the rarer it is, the further you drop.</p>
+
+        <div class="guide-grid">
+          <article class="card-light guide-card">
+            <span class="guide-num">01</span>
+            <h2>Read, then type</h2>
+            <p>Each prompt shows for a few seconds before the input unlocks. Then you have 25 seconds to type one answer. Spelling is forgiving: we strip capitals, punctuation and accents, and accept typos for recognized answers.</p>
+          </article>
+          <article class="card-light guide-card">
+            <span class="guide-num">02</span>
+            <h2>Rarer goes deeper</h2>
+            <p>Every recognized answer lands in a rarity tier worth 10 to 100 points. Each point is 10 studs of depth. A perfect seven-answer dive reaches 7,000 studs — The Void.</p>
+          </article>
+          <article class="card-light guide-card">
+            <span class="guide-num">03</span>
+            <h2>No penalty for typos</h2>
+            <p>If we don't recognize your answer, you can fix it or try another — the clock keeps running, and the prompt only locks once we recognize what you typed or time runs out.</p>
+          </article>
+          <article class="card-light guide-card">
+            <span class="guide-num">04</span>
+            <h2>One ranked dive a day</h2>
+            <p>The Daily Dive is the same for everyone and resets at midnight UTC. You get one ranked attempt per day, saved on this device. Want more? Endless practice serves random prompts, unlimited times.</p>
+          </article>
+        </div>
+
+        <div class="tier-band" id="tiers">
+          <div class="section-head">
+            <div>
+              <p class="section-eyebrow">The rarity ladder</p>
+              <h2 class="section-title">Six tiers, 10 to 100 points.</h2>
+            </div>
+            <p class="section-sub">Rarity reflects how likely an average Roblox player is to think of that answer first. A famous answer to an open prompt can still be a deep cut if few people would name it.</p>
+          </div>
+          <div class="tier-grid" id="tierLadderGuide"></div>
+        </div>
+
+        <div class="guide-bottom">
+          <div class="card-light field-notes">
+            <h2>Field notes</h2>
+            <ul>
+              <li><strong>Scan the category first.</strong> Use the first seconds to think of three valid answers before picking one.</li>
+              <li><strong>Skip the headline answer.</strong> If it popped into your head instantly, it probably popped into everyone's.</li>
+              <li><strong>Stay inside the set.</strong> An answer must actually fit the prompt — a clever joke we don't recognize won't score.</li>
+              <li><strong>Commit before zero.</strong> A solid uncommon answer beats losing the prompt while hunting for the perfect one.</li>
+            </ul>
+          </div>
+          <div class="guide-cta">
+            <p class="section-eyebrow">Ready when you are</p>
+            <h2 class="section-title">Today's dive is waiting.</h2>
+            <div class="guide-cta-actions">
+              <a class="btn btn-primary btn-lg" href="/play" data-link><span data-bind="heroCtaLabel">Play today's dive</span> <span class="btn-arrow" aria-hidden="true">→</span></a>
+              <button class="btn btn-ghost btn-lg" type="button" data-action="play-endless">Practice endless</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLAY VIEW ============ -->
+    <section class="view view-play" id="view-play" data-view-panel="play" data-layer="0" hidden>
+      <div class="play-bg" aria-hidden="true">
+        <div class="stud-grid"></div>
+        <span class="brick"></span><span class="brick"></span><span class="brick"></span><span class="brick"></span>
+        <span class="brick"></span><span class="brick"></span><span class="brick"></span><span class="brick"></span>
+      </div>
+
+      <div class="play-topbar">
+        <a class="brand brand-sm" href="/" data-exit-play aria-label="Robllion — exit to home">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <defs>
+              <linearGradient id="markGradPlay" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#00A2FF"/><stop offset="1" stop-color="#335FFF"/>
+              </linearGradient>
+            </defs>
+            <rect x="4" y="13" width="32" height="24" rx="6" fill="url(#markGradPlay)"/>
+            <rect x="4" y="25" width="32" height="5" fill="rgba(8,14,40,.22)"/>
+            <rect x="9" y="6" width="8" height="8" rx="2.5" fill="#F7F7F8"/>
+            <rect x="23" y="6" width="8" height="8" rx="2.5" fill="#F7F7F8"/>
+            <circle cx="14" cy="24" r="2.2" fill="#fff"/><circle cx="26" cy="24" r="2.2" fill="#fff"/>
+            <path d="M14.5 29.5c2.6 2.6 8.4 2.6 11 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-word">ROB<span class="brand-accent">LLION</span></span>
+        </a>
+        <div class="topbar-right">
+          <span class="mode-chip" id="playModeChip">Daily Dive</span>
+          <a class="exit-link" href="/" data-exit-play>Exit</a>
+        </div>
+      </div>
+
+      <div class="play-wrap">
+        <div class="play-stage" id="playStage"></div>
+      </div>
+
+      <div class="layer-toast" id="layerToast" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-word">ROB<span class="brand-accent">LLION</span></span>
+        <p>A daily Roblox rarity game. Name the answer nobody else will think of.</p>
+      </div>
+      <nav class="footer-col" aria-label="Play">
+        <h3>Play</h3>
+        <a href="/play" data-link>Daily dive</a>
+        <button class="footer-link" type="button" data-action="play-endless">Endless practice</button>
+        <a href="/how-to-play" data-link>How to play</a>
+      </nav>
+      <nav class="footer-col" aria-label="About">
+        <h3>About</h3>
+        <a href="/how-to-play#tiers" data-link>Rarity tiers</a>
+        <span>Alpha v0.1.0</span>
+        <span>No accounts. No tracking.</span>
+      </nav>
+    </div>
+    <p class="footer-legal">Unofficial fan project. Not affiliated with, endorsed by, or sponsored by Roblox Corporation. Roblox is a trademark of Roblox Corporation. No Roblox assets, logos, or artwork are used on this site.</p>
+  </footer>
+
+  <noscript>
+    <div class="noscript">Robllion needs JavaScript to play. Please enable it and reload.</div>
+  </noscript>
+
+  <script src="/js/app.js?v=0.1.0a2" defer></script>
+</body>
+</html>

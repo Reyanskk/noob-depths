@@ -1,37 +1,66 @@
-# Noob Depths
+# Robllion
 
 A daily Roblox rarity trivia game in the spirit of Krillion: seven prompts, 25 seconds each, and the rarer your answer the deeper you dig. Every point is 10 studs — a perfect dive reaches The Void at 7,000 studs.
 
 > Unofficial fan project. Not affiliated with, endorsed by, or sponsored by Roblox Corporation.
 
+**Public address:** `https://robllion.freesrv.com` (point the subdomain at the Node server described below).
+
 ## Status
 
-**v0.1.0-alpha** — backend, prompt bank and API are in place. Frontend is in progress.
+**v0.1.0-alpha — playable.** Landing page, how-to-play guide, daily dive, endless practice, tier reveals, results, share text and local attempt persistence are in place.
 
 - Zero npm dependencies (plain Node.js `http` server) — runs on Wispbyte's free Node.js server (512 MB RAM / 1 GB disk) or anywhere Node 18+ runs.
-- Signed, stateless round tokens: the browser never receives the answer lists, and timers are enforced server-side.
+- Signed, stateless round tokens: the browser never receives the answer lists, and the server enforces previews and deadlines.
 - Typo-tolerant answer matching (aliases + Damerau-Levenshtein fuzzy match).
 - Daily Dive seeded from the UTC date (same prompts for everyone) + Endless practice mode.
+- One ranked daily attempt per device, saved in `localStorage`; replay as an unranked practice run afterwards.
+- Mobile-first UI, keyboard support, reduced-motion support, no accounts, no trackers.
 - Rarity tiers: NPC 10 · Glitch 15 · Rookie 30 · Pro 60 · Sweat 85 · Hacker 100.
+
+### Alpha limitations
+
+- The daily attempt guard is client-side (`localStorage`); there are no accounts or server-side leaderboards yet.
+- The prompt bank is committed to this public repo, so it is readable by anyone who looks. The API never sends answers during a dive, but this is not a competitive anti-cheat build.
+- `simulator` currently has no 85-point answer; the bank builder prints this as a warning. Everything else has full tier coverage.
 
 ## Run locally
 
 ```bash
 npm run build:bank   # regenerate data/prompts.json from data/*.js sources
 npm start            # http://localhost:3000
-npm test             # API test suite
+npm test             # API test suite (spawns the server with compressed timings)
 ```
 
 `PORT` controls the listening port (default `3000`). In production set `SESSION_SECRET` to a long random string; if unset the server persists one in `data/.session-secret`.
+
+Optional timing overrides (used by the tests, not needed in production): `PREVIEW_MS`, `ANSWER_MS`, `REVEAL_PAD_MS`, `GRACE_MS`.
 
 ## API
 
 | Method | Path | Purpose |
 |---|---|---|
-| `GET` | `/api/meta` | Server time, today's dive number, tier and layer metadata |
+| `GET` | `/api/meta` | Server time, today's dive number, reset time, tier/layer metadata |
 | `POST` | `/api/dive/start` | `{ "mode": "daily" \| "endless" }` → signed token + 7 prompts (no answers) |
 | `POST` | `/api/answer` | `{ "token", "answer" }` or `{ "token", "timeout": true }` → tier/points + next token or final results |
 | `GET` | `/healthz` | Health check |
+
+Unknown answers return `accepted: false` and keep the same token, so the player can retry while the clock runs. Answers typed before the preview ends are rejected as `too_early`. A completed dive returns all prompt answers and per-prompt tiers for the results screen.
+
+## Deploying to Wispbyte (free plan)
+
+1. Create a **free Node.js server** in the Wispbyte client panel.
+2. Upload this project (or connect the GitHub repo). Keep `data/prompts.json` in the upload; it is the built bank.
+3. Set the panel's startup/entry file to `server.js` (or the equivalent start command: `node server.js`).
+4. Make sure the app's `PORT` matches the port assigned to the server in the panel. The server binds `0.0.0.0` and reads `PORT` from the environment; if the panel injects `PORT`, no manual setting is needed.
+5. Set `SESSION_SECRET` to a long random string in the panel's environment variables if available. Otherwise the server creates and stores one under `data/`.
+6. Start the server and check `/healthz`; it should return `{"ok":true,...}`.
+7. Attach the created subdomain (`robllion.freesrv.com`) to this server in the panel's subdomain settings. The Node server serves both the API and the static frontend, so no separate website product is needed.
+8. Log in to the free panel at least once every 14 days to keep the server running.
+
+### Why a Node server instead of static hosting?
+
+A static-only deploy would expose the whole answer bank to the browser. This project keeps answers behind `/api/answer` and signs each round, so the Node runtime is required.
 
 ## Editing the prompt bank
 
@@ -40,14 +69,7 @@ npm test             # API test suite
 - `data/prompt-themed.js` — horror, simulator, classic, anime and driving prompts.
 - `scripts/build-bank.js` — validates duplicates, builds `data/prompts.json`, sets the daily pool order. Add `Name | alias one; alias two` for aliases.
 
-## Deploying to Wispbyte (free plan)
-
-1. Create a **free Node.js server** in the Wispbyte client panel.
-2. Upload this project (or connect the GitHub repo), keeping `data/prompts.json` in the upload.
-3. Create the server, set the startup/entry file to `server.js` (or start command `node server.js`).
-4. Set `PORT` to the port shown in **Console → Server info → Address** (the number after `:`), or the platform's injected `PORT` if provided.
-5. Start the server, then optionally add a free subdomain (e.g. `noob-depths.wisp.uno`) under **Subdomains**.
-6. Log in to the panel at least once every 14 days to keep the free server running.
+After editing any source file run `npm run build:bank`, then `npm test`.
 
 ## Project layout
 
@@ -56,6 +78,18 @@ server.js                  API, token signing, scoring, static serving
 lib/normalize.js           answer normalization + edit distance
 data/                      prompt sources and generated prompts.json
 scripts/build-bank.js      prompt bank builder / validator
-public/                    frontend (static HTML/CSS/JS)
-test/                      server tests
+public/                    frontend (HTML/CSS/JS, self-hosted font, SVG art)
+test/                      server API tests
 ```
+
+## Tests
+
+The suite covers metadata/static serving, daily determinism, endless uniqueness, too-early rejection, fuzzy matching, unknown-answer retries, server deadline enforcement, a perfect seven-prompt dive, a dive with a timeout, and tampered tokens:
+
+```bash
+npm test
+```
+
+## License
+
+MIT — see `LICENSE`.

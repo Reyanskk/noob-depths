@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Noob Depths — alpha server.
+ * Robllion — alpha server.
  * Zero npm dependencies: plain Node http + static files + JSON API.
  * Runs on Wispbyte's free Node.js server (PORT comes from the panel).
  */
@@ -15,12 +15,23 @@ const { normalize, editDistance, toleranceFor } = require('./lib/normalize');
 const ROOT = __dirname;
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const DATA_DIR = path.join(ROOT, 'data');
-const PORT = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || '0.0.0.0';
 
-const PREVIEW_MS = 3000;
-const ANSWER_MS = 25000;
-const GRACE_MS = 2500; // network tolerance on top of the server-side deadline
+function envInt(name, fallback, min, max) {
+  const raw = process.env[name];
+  if (raw === undefined || raw === '') return fallback;
+  const n = Number(raw);
+  if (!Number.isFinite(n)) return fallback;
+  return Math.min(max, Math.max(min, Math.round(n)));
+}
+
+const PORT = envInt('PORT', 3000, 0, 65535);
+const PREVIEW_MS = envInt('PREVIEW_MS', 3000, 0, 60000);
+const ANSWER_MS = envInt('ANSWER_MS', 25000, 100, 600000);
+// Extra server-side preview padding after a scored prompt so the client can play its
+// 1.4s tier-reveal stamp and still show a full 3s preview for the next prompt.
+const REVEAL_PAD_MS = envInt('REVEAL_PAD_MS', 1400, 0, 10000);
+const GRACE_MS = envInt('GRACE_MS', 2500, 0, 30000); // network tolerance on top of the server-side deadline
 const PROMPTS_PER_DIVE = 7;
 const MAX_ANSWER_LENGTH = 64;
 const MAX_BODY_BYTES = 8 * 1024;
@@ -52,7 +63,7 @@ const EPOCH_UTC = Date.UTC(2026, 0, 1);
 
 // ---------- prompt bank ----------
 const bank = loadBank();
-const pool = bank.prompts;
+const prompts = bank.prompts;
 
 function loadBank() {
   const file = path.join(DATA_DIR, 'prompts.json');
@@ -333,6 +344,10 @@ function securityHeaders(res) {
   res.setHeader('X-Frame-Options', 'SAMEORIGIN');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
   res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  res.setHeader(
+    'Content-Security-Policy',
+    "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+  );
 }
 
 function sendJson(res, status, data) {
@@ -441,7 +456,7 @@ function advanceOrFinish(payload, rec, now) {
     return { done: true, results, serverNow: now };
   }
 
-  const startsAt = now + PREVIEW_MS;
+  const startsAt = now + PREVIEW_MS + REVEAL_PAD_MS;
   const deadline = startsAt + ANSWER_MS;
   const nextPayload = { ...payload, i: nextIdx, a: nextAnswers, s: startsAt, d: deadline };
   const nextPrompt = prompts[payload.p[nextIdx]];
@@ -462,6 +477,19 @@ function handleAnswer(body) {
   const now = Date.now();
   const prompt = prompts[payload.p[payload.i]];
   const timedOutByServer = now > payload.d + GRACE_MS;
+
+  // No typing before the preview ends — the server owns the clock.
+  if (now < payload.s) {
+    return {
+      result: 'too_early',
+      accepted: false,
+      promptIndex: payload.i,
+      message: 'Hold on — the timer has not started yet.',
+      serverNow: now,
+      startsAt: payload.s,
+      deadline: payload.d,
+    };
+  }
 
   // Client-reported timeout, or the server deadline already passed.
   if (body.timeout === true || timedOutByServer) {
@@ -674,7 +702,8 @@ server.headersTimeout = 10000;
 server.keepAliveTimeout = 5000;
 
 server.listen(PORT, HOST, () => {
-  console.log(`Noob Depths alpha listening on http://${HOST}:${PORT}`);
+  const addr = server.address();
+  console.log(`Robllion alpha listening on http://${HOST}:${addr.port}`);
   console.log(`Prompt bank: ${Object.keys(prompts).length} prompts, daily pool ${bank.pool.length}`);
   if (!process.env.SESSION_SECRET) console.log('SESSION_SECRET not set — using persisted local secret (data/.session-secret).');
 });
