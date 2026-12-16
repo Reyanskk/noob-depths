@@ -25,7 +25,8 @@ function envInt(name, fallback, min, max) {
   return Math.min(max, Math.max(min, Math.round(n)));
 }
 
-const PORT = envInt('PORT', 3000, 0, 65535);
+// Wispbyte/Pterodactyl expose the primary allocation as SERVER_PORT; plain Node hosts use PORT.
+const PORT = envInt('PORT', envInt('SERVER_PORT', 3000, 0, 65535), 0, 65535);
 const PREVIEW_MS = envInt('PREVIEW_MS', 3000, 0, 60000);
 const ANSWER_MS = envInt('ANSWER_MS', 25000, 100, 600000);
 // Extra server-side preview padding after a scored prompt so the client can play its

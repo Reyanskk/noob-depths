@@ -50,13 +50,15 @@ Unknown answers return `accepted: false` and keep the same token, so the player 
 ## Deploying to Wispbyte (free plan)
 
 1. Create a **free Node.js server** in the Wispbyte client panel.
-2. Upload this project (or connect the GitHub repo). Keep `data/prompts.json` in the upload; it is the built bank.
-3. Set the panel's startup/entry file to `server.js` (or the equivalent start command: `node server.js`).
-4. Make sure the app's `PORT` matches the port assigned to the server in the panel. The server binds `0.0.0.0` and reads `PORT` from the environment; if the panel injects `PORT`, no manual setting is needed.
+2. Upload this project (or connect the GitHub repo). Keep `data/prompts.json` in the upload; it is the built bank. Unzip [the release zip] at the server root so `index.js`, `server.js` and `data/` sit directly in `/home/container/`.
+3. Open **Startup** and set **JS_FILE** to `index.js` (the default) or `server.js`. Both work: `index.js` is a thin entry point for panels that expect it.
+4. Note the port in **Console → Server info → Address** (the number after `:`). The app binds `0.0.0.0` and automatically uses `PORT`, then `SERVER_PORT` (the allocation Wispbyte/Pterodactyl injects). If the console still logs port 3000, edit the **Startup Command** to force the panel port, e.g. `PORT=16164 node index.js`, or add `PORT` as an environment variable.
 5. Set `SESSION_SECRET` to a long random string in the panel's environment variables if available. Otherwise the server creates and stores one under `data/`.
-6. Start the server and check `/healthz`; it should return `{"ok":true,...}`.
-7. Attach the created subdomain (`robllion.freesrv.com`) to this server in the panel's subdomain settings. The Node server serves both the API and the static frontend, so no separate website product is needed.
+6. Press **Start** in **Console** and confirm the log says `listening on http://0.0.0.0:<assigned port>`. Check `/healthz`; it should return `{"ok":true,...}`.
+7. Attach the created subdomain (`robllion.freesrv.com`) to this server in **Subdomains**. Subdomains route to the server's primary port — open `https://robllion.freesrv.com/` without a `:port` suffix. The Node server serves both the API and the static frontend, so no separate website product is needed.
 8. Log in to the free panel at least once every 14 days to keep the server running.
+
+If the subdomain still shows **"Web server isn't running"**, open **Console** and check for a startup error (wrong JS_FILE, missing `data/prompts.json`, or port mismatch). The process must stay running and listen on the assigned port, not `localhost`.
 
 ### Why a Node server instead of static hosting?
 
@@ -74,6 +76,7 @@ After editing any source file run `npm run build:bank`, then `npm test`.
 ## Project layout
 
 ```
+index.js                   thin entry point for Wispbyte's default JS_FILE
 server.js                  API, token signing, scoring, static serving
 lib/normalize.js           answer normalization + edit distance
 data/                      prompt sources and generated prompts.json
